@@ -16,7 +16,7 @@ I build websites and web apps, end to end. Any kind: a landing page, a business 
 
 **[Mostasharak Albeii](https://mostasharakalbeei.com/)** — bilingual Arabic and English website for an environmental consulting practice in Riyadh. Hand-built, no framework, fully static, with a JSON-LD service catalog and a WhatsApp contact flow. [Source](https://github.com/Adamz403/mostasharak-albeei-v10)
 
-**Cook With Me** — a smart cooking and ingredient substitution platform, built in TypeScript. Private repository.
+**[Cook With Me](https://github.com/Adamz403/cook-with-me)** — a cooking site that starts from what is already in your kitchen: pantry matching and ingredient substitutions, built in React, TypeScript and React Router.
 
 ## Stack
 
