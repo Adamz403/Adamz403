@@ -14,9 +14,9 @@ I build websites and web apps, end to end. Any kind: a landing page, a business 
 
 ## Selected work
 
-**[Mostasharak Albeii](https://mostasharakalbeei.com/)** — bilingual Arabic and English website for an environmental consulting practice in Riyadh. Hand-built, no framework, fully static, with a JSON-LD service catalog and a WhatsApp contact flow. [Source](https://github.com/Adamz403/mostasharak-albeei-v10)
+**[Mostasharak Albeii](https://mostasharakalbeei.com/)** — bilingual Arabic and English website for an environmental consulting practice in Riyadh. Hand-built, no framework, fully static, with a JSON-LD service catalog and a WhatsApp contact flow. [Source](https://github.com/mahmoudabas-dev/mostasharak-albeei-v10)
 
-**[Cook With Me](https://github.com/Adamz403/cook-with-me)** — a cooking site that starts from what is already in your kitchen: pantry matching and ingredient substitutions, built in React, TypeScript and React Router.
+**[Cook With Me](https://github.com/mahmoudabas-dev/cook-with-me)** — a cooking site that starts from what is already in your kitchen: pantry matching and ingredient substitutions, built in React, TypeScript and React Router.
 
 ## Stack
 
